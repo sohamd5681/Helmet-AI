@@ -1,0 +1,118 @@
+[
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\drawable_ai_background.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\drawable\\ai_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\drawable_ring_purple_faded.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\drawable\\ring_purple_faded.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\drawable_bg_kinetic_card.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\drawable\\bg_kinetic_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.aura.app-debug-42:/layout_activity_main.xml.flat",
+        "source": "com.example.aura.app-main-44:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.aura.app-debug-42:/layout_activity_hotspot.xml.flat",
+        "source": "com.example.aura.app-main-44:/layout/activity_hotspot.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\drawable_btn_vibranium_border.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\drawable\\btn_vibranium_border.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\layout_activity_emergency_contact.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\layout\\activity_emergency_contact.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\drawable_circle_vibranium_border.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\drawable\\circle_vibranium_border.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\drawable_btn_kinetic_border.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\drawable\\btn_kinetic_border.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\drawable_dot_pulse_purple.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\drawable\\dot_pulse_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\drawable_logo.png.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\drawable\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-debug-42:\\layout_activity_hotspot.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\9.0-milestone-1\\com.example.aura.app-main-44:\\layout\\activity_hotspot.xml"
+    }
+]

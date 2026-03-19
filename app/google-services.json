@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "503507751128",
+    "firebase_url": "https://friday-7f874-default-rtdb.firebaseio.com",
+    "project_id": "friday-7f874",
+    "storage_bucket": "friday-7f874.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:503507751128:android:c0c1daf20e354d959187ad",
+        "android_client_info": {
+          "package_name": "com.example.aura"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZOWtKE7Ig7vrgH6mxgRfYVQTnoBW-hos"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
